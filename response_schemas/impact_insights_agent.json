@@ -1,0 +1,21 @@
+{
+  "agent_name": "Impact Insights Agent",
+  "agent_id": "699a86fe482d2b477bfc47eb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "narrative_summary": { "type": "string" },
+    "key_achievements": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "engagement_highlights": { "type": "string" },
+    "community_impact": { "type": "string" },
+    "growth_suggestions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "impact_score": { "type": "number" }
+  }
+}

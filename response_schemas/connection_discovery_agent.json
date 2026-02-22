@@ -1,0 +1,27 @@
+{
+  "agent_name": "Connection Discovery Agent",
+  "agent_id": "699a86fdd5e86513c94d31c0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "bio": { "type": "string" },
+          "shared_interests": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "match_score": { "type": "number" },
+          "match_reason": { "type": "string" },
+          "suggested_action": { "type": "string" }
+        }
+      }
+    },
+    "summary": { "type": "string" }
+  }
+}

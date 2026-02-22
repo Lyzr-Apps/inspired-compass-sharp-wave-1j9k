@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "connection_discovery_agent",
+      "type": "Agent",
+      "label": "Connection Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a86fdd5e86513c94d31c0",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    {
+      "id": "creative_assistant_agent",
+      "type": "Agent",
+      "label": "Creative Assistant Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a86fe482d2b477bfc47e9",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    {
+      "id": "impact_insights_agent",
+      "type": "Agent",
+      "label": "Impact Insights Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a86fe482d2b477bfc47eb",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.5,
+      "top_p": 0.9
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "connection_discovery_agent" },
+    { "source": "input_node", "target": "creative_assistant_agent" },
+    { "source": "input_node", "target": "impact_insights_agent" },
+    { "source": "connection_discovery_agent", "target": "output_node" },
+    { "source": "creative_assistant_agent", "target": "output_node" },
+    { "source": "impact_insights_agent", "target": "output_node" }
+  ]
+}

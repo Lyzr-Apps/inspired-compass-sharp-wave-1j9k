@@ -1,0 +1,17 @@
+{
+  "agent_name": "Creative Assistant Agent",
+  "agent_id": "699a86fe482d2b477bfc47e9",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "title": { "type": "string" },
+    "body": { "type": "string" },
+    "suggested_tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "post_type": { "type": "string" },
+    "writing_tips": { "type": "string" }
+  }
+}

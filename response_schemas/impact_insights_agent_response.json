@@ -1,0 +1,32 @@
+{
+  "agent_name": "Impact Insights Agent",
+  "agent_id": "699a86fe482d2b477bfc47eb",
+  "description": "Summarizes a member's contribution history, badges earned, engagement patterns, and overall community impact into a motivating narrative report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "narrative_summary": "string",
+    "key_achievements": [
+      "string"
+    ],
+    "engagement_highlights": "string",
+    "community_impact": "string",
+    "growth_suggestions": [
+      "string"
+    ],
+    "impact_score": "number"
+  },
+  "example_response": {
+    "narrative_summary": "sample string",
+    "key_achievements": [
+      "sample string"
+    ],
+    "engagement_highlights": "sample string",
+    "community_impact": "sample string",
+    "growth_suggestions": [
+      "sample string"
+    ],
+    "impact_score": 0
+  }
+}

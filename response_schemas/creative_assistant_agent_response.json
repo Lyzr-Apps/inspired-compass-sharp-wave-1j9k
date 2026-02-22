@@ -1,0 +1,26 @@
+{
+  "agent_name": "Creative Assistant Agent",
+  "agent_id": "699a86fe482d2b477bfc47e9",
+  "description": "Helps members draft community posts, project descriptions, or mentorship offerings using a warm, inclusive, and encouraging tone aligned with Inspired Compass values",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "body": "string",
+    "suggested_tags": [
+      "string"
+    ],
+    "post_type": "string",
+    "writing_tips": "string"
+  },
+  "example_response": {
+    "title": "sample string",
+    "body": "sample string",
+    "suggested_tags": [
+      "sample string"
+    ],
+    "post_type": "sample string",
+    "writing_tips": "sample string"
+  }
+}

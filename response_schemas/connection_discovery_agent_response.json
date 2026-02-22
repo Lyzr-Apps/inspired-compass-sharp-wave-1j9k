@@ -1,0 +1,38 @@
+{
+  "agent_name": "Connection Discovery Agent",
+  "agent_id": "699a86fdd5e86513c94d31c0",
+  "description": "Analyzes user profile, interests, and stated goals to generate personalized recommendations of community members to connect with, explaining why each match is relevant",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendations": [
+      {
+        "name": "string",
+        "bio": "string",
+        "shared_interests": [
+          "string"
+        ],
+        "match_score": "number",
+        "match_reason": "string",
+        "suggested_action": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "recommendations": [
+      {
+        "name": "sample string",
+        "bio": "sample string",
+        "shared_interests": [
+          "sample string"
+        ],
+        "match_score": 0,
+        "match_reason": "sample string",
+        "suggested_action": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

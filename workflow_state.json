@@ -1,0 +1,33 @@
+{
+  "agents": {
+    "connection_discovery_agent": {
+      "agent_id": "699a86fdd5e86513c94d31c0",
+      "name": "Connection Discovery Agent",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    "creative_assistant_agent": {
+      "agent_id": "699a86fe482d2b477bfc47e9",
+      "name": "Creative Assistant Agent",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "impact_insights_agent": {
+      "agent_id": "699a86fe482d2b477bfc47eb",
+      "name": "Impact Insights Agent",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.5,
+      "top_p": 0.9
+    }
+  },
+  "agent_ids": [
+    "699a86fdd5e86513c94d31c0",
+    "699a86fe482d2b477bfc47e9",
+    "699a86fe482d2b477bfc47eb"
+  ]
+}
